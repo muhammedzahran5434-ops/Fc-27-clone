@@ -1,0 +1,1 @@
+Android target preparation only. Install Android Studio/SDK/NDK versions supported by your selected Unreal Engine release. Use Mobile Forward/appropriate mobile renderer, lower scalability tiers, ASTC texture compression where supported, reduced crowd density, baked/limited lighting, and device profiling. This project has NOT yet been packaged or tested on Android.

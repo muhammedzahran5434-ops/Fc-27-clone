@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "Category": "Games",
+  "Description": "Original football gameplay prototype",
+  "Modules": [
+    {
+      "Name": "UltimateFootball27",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
